@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset-btn="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sketch</title>
+
+    <link rel="stylesheet" type="text/css" href="style.css">
+
+    <!-- Linking to the main p5.js library, which allows your code to use all 
+       p5 functions. Using this version while developing your code allows p5 
+       to provide more Friendly Error Messages if you mess something up...-->
+    <script src="libraries/p5.js"></script>
+
+    <!-- Once your project is working completely, you can comment out the link
+       to p5.js above, and instead link to this minified version. The minified
+       version takes less space, and turns off Friendly Error Messages. This 
+       increases the speed of your program quite dramatically in some cases.-->
+    <!-- <script src="libraries/p5.min.js"></script> -->
+
+    <script src="libraries/p5.sound.min.js"></script>
+  </head>
+
+  <body>
+    <script src="sketch.js"></script>
+    
+    <link href='https://fonts.googleapis.com/css?family=Kings' rel='stylesheet'>  <!-- font for title -->
+
+
+
+    <h1>Rubicks Cube Simulator</h1> <!-- title -->
+
+    <button class="play-btn">Play
+      <img class="arrow" src="down.png" alt="downarrow">
+    </button>
+
+    
+    <div class="sidenav">
+      <div class="dropdown">
+
+        <!-- https://jperm.net/3x3/moves - notations -->
+        <button class="control-btn">Controls
+          <img class="arrow" src="down.png" alt="downarrow">
+        </button>
+
+        <div class="dropdown-container">
+
+            <!--CLockwise -->
+            <button class="dropdown-btn">Clockwise
+              <img class="arrow" src="down.png" alt="downarrow">
+            </button>
+
+            <ul class="dropdown-container">
+
+              <li code="r">
+                <code>r</code>: 
+                <input class="input" type="text" name="r key" maxlength="1" placeholder="r">
+                <button class="set-btn" type="submit" value="Submit">set </button>    
+              </li>
+
+              <li code="l">
+                <code>l</code>: 
+                <input class="input" type="text" name="l key" maxlength="1" placeholder="l">
+                <button class="set-btn" type="submit" value="Submit">set </button>    
+              </li>
+
+              <li code="u">
+                <code>u</code>: 
+                <input class="input" type="text" name="u key" maxlength="1" placeholder="u">
+                <button class="set-btn" type="submit" value="Submit">set </button>    
+              </li>
+
+              <li code="d">
+                <code>d</code>: 
+                <input class="input" type="text" name="d key" maxlength="1" placeholder="d">
+                <button class="set-btn" type="submit" value="Submit">set </button>    
+              </li>
+
+              <li code="f">
+                <code>f</code>: 
+                <input class="input" type="text" name="f key" maxlength="1" placeholder="f">
+                <button class="set-btn" type="submit" value="Submit">set </button>    
+              </li>
+
+              <li code="b">
+                <code>b</code>: 
+                <input class="input" type="text" name="b key" maxlength="1" placeholder="b">
+                <button class="set-btn" type="submit" value="Submit">set </button>   
+               </li>
+
+            </ul>
+
+            <!-- Counter-CLockwise -->
+            <button class="dropdown-btn">Counter-Clockwise
+              <img class="arrow" src="down.png" alt="downarrow">
+            </button>
+
+            <ul class="dropdown-container">
+
+              <li code="r'">
+                <code>r'</code>: 
+                <input class="input" type="text" name="r' key"  maxlength="1" placeholder="R">
+                <button class="set-btn" type="submit" value="Submit">set </button>    
+              </li>
+
+              <li code="l'">
+                <code>l'</code>: 
+                <input class="input" type="text" name="l' key"  maxlength="1" placeholder="L">
+                <button class="set-btn" type="submit" value="Submit">set </button>    
+              </li>
+
+              <li code="u'">
+                <code>u'</code>: 
+                <input class="input" type="text" name="u' key"  maxlength="1" placeholder="U">
+                <button class="set-btn" type="submit" value="Submit">set </button>    
+              </li>
+
+              <li code="d'">
+                <code>d'</code>: 
+                <input class="input" type="text" name="d' key"  maxlength="1" placeholder="D">
+                <button class="set-btn" type="submit" value="Submit">set </button>    
+              </li>
+
+              <li code="f'">
+                <code>f'</code>: 
+                <input class="input" type="text" name="f' key"  maxlength="1" placeholder="F">
+                <button class="set-btn" type="submit" value="Submit">set </button>    
+              </li>
+
+              <li code="b'">
+                <code>b'</code>: 
+                <input class="input" type="text" name="b' key"  maxlength="1" placeholder="B">
+                <button class="set-btn" type="submit" value="Submit">set </button>    
+              </li>
+
+            </ul>
+        </div>
+
+        <!-- notation -->
+        <button class="notation-btn">Notations
+          <img class="arrow" src="down.png" alt="downarrow">
+        </button>
+
+        <!-- images -->
+        <div class="dropdown-container">
+          <img src="clockwise-rotations.png" alt="clockwise-rotations" class="move img">
+          <img src="counter-clockwise-rotations.png" alt="counter-clockwise-rotations" class="move img">
+        </div>
+      </div>
+      <button class="solve-btn">Solve Cube
+        <img src="sole-icon.png" alt="solve-icon" class="solve-img">
+      </button>
+
+      <button class="reset-btn">Reset Cube
+        <img src="reset-icon.png" alt="reset-icon" class="reset-img">
+      </button>
+    </div>
+  </body>
+</html>
