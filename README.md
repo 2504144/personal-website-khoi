@@ -1,17 +1,31 @@
-Khoi Projects
-=============
+# Khoi Tran: personal website
 
-Rubiks Cube Simulator  - CS30 major project (github.com/2504144/cs30-major-project)
-Minesweeper            - CS30 grid-based game
-Maze Generator         - CS30 arrays and object notation project
-Pong                   - CS30 interactive scene
-Portfolio Website      - my personal site (index.html, style.css, drawings.html)
+My personal portfolio website, plus the code for every project shown on it.
 
-The four games came from github.com/2504144. To run one, open its folder in
-VS Code and use Live Server, or open index.html in a browser.
+**Live site:** https://2504144.github.io/personal-website-khoi/
 
-Play online:
-  Rubiks Cube Simulator  https://2504144.github.io/cs30-major-project/
-  Minesweeper            https://2504144.github.io/Projects/grid-based-game/
-  Maze Generator         https://2504144.github.io/Projects/arrays-and-object-notation/
-  Pong                   https://2504144.github.io/Projects/interactive-scene/
+## Layout
+
+```
+index.html        <- front page: about me, projects, skills, contact
+drawings.html     <- my drawings (personal art + professional drawings)
+style.css         <- styles for the whole site
+images/           <- screenshots of my games used on the site
+projects/
+  rubiks-cube-simulator/   CS30 major project: 3D Rubik's Cube with animated turns
+  minesweeper/             grid-based game
+  maze-generator/          random maze made with recursive backtracking
+  pong/                    two-player Pong
+```
+
+Every project folder runs on its own: open its `index.html`, or play it from the live site.
+
+The Rubik's Cube also has its own repo: [cs30-major-project](https://github.com/2504144/cs30-major-project). The rest of my CS30 class work is at [2504144.github.io](https://2504144.github.io/).
+
+## Built with
+
+JavaScript, [p5.js](https://p5js.org), HTML and CSS.
+
+## Contact
+
+Email: khoitran080208@gmail.com
