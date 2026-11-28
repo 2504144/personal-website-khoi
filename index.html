@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Shantell+Sans:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=202611280414">
+  <link rel="stylesheet" href="style.css?v=202611280420">
 </head>
 <body>
 
@@ -44,25 +44,25 @@
       <ul class="doodles">
         <li>
           <a class="polaroid game-cube" href="#cube">
-            <img src="images/cube-thumb.jpg" alt="The Rubik's Cube simulator with a scrambled cube">
+            <img src="images/cube-thumb.jpg?v=202611280420" alt="The Rubik's Cube simulator with a scrambled cube mid-turn">
             <b>Rubik's Cube sim</b>
           </a>
         </li>
         <li>
           <a class="polaroid game-minesweeper" href="#minesweeper">
-            <img src="images/minesweeper.jpg" alt="Minesweeper mid-game with flags placed" style="object-position:50% 30%">
+            <img src="images/minesweeper-thumb.jpg?v=202611280420" alt="Minesweeper mid-game on a 16 by 16 grid with flags placed">
             <b>Minesweeper</b>
           </a>
         </li>
         <li>
           <a class="polaroid game-maze" href="#maze">
-            <img src="images/maze.jpg" alt="A random maze with the player partway through" style="object-position:20% 40%">
+            <img src="images/maze-thumb.jpg?v=202611280420" alt="A random maze with the red player dot partway through and a trail behind it">
             <b>Maze generator</b>
           </a>
         </li>
         <li>
           <a class="polaroid game-pong" href="#pong">
-            <img src="images/pong.jpg" alt="Pong with both paddles and the ball in play" style="object-fit:contain">
+            <img src="images/pong-thumb.jpg?v=202611280420" alt="Pong with rounded glowing paddles and the ball in play">
             <b>Two-player Pong</b>
           </a>
         </li>
@@ -103,47 +103,47 @@
       <div class="projects">
 
         <article class="project game-cube" id="cube">
-          <img class="shot" src="images/cube.jpg" alt="Screenshot of the Rubik's Cube simulator: a scrambled 3D cube beside the controls sidebar" width="960" height="505" loading="lazy">
+          <img class="shot" src="images/cube.jpg?v=202611280420" alt="Screenshot of the Rubik's Cube simulator: a scrambled 3D cube with one face part way through a turn" width="960" height="505" loading="lazy">
           <div class="body">
             <div class="when">My CS30 major project · Spring 2025</div>
             <h3>Rubik's Cube simulator</h3>
-            <p>A 3D Rubik's Cube you can scramble and then try to solve in your browser. Every face turns smoothly, the camera flies around the cube, you can change which keys turn which side, and there's a notation guide in the sidebar if you forget what R or U' means.</p>
-            <p class="learned"><b>What I learned:</b> how to store a whole cube in a 3D array, so every turn moves the colours exactly like a real cube. The smooth turning animation was the hardest part: I cut it to hit the deadline, then came back later and finished it by spinning the layer first and only moving the cubes once the turn is done.</p>
+            <p>A 3D Rubik's Cube you can scramble and then try to solve in your browser. Every face turns smoothly, and you drag to spin the camera around the cube. You can change which keys turn which side, there's a notation guide in the sidebar, and Solve shows every move turning back.</p>
+            <p class="learned"><b>What I learned:</b> how to store a whole cube in a 3D array, so every turn moves the colours exactly like a real cube. The smooth turning animation was the hardest part. I cut it to hit the deadline, and it has been added to the game since.</p>
             <ul class="tags"><li>p5.js WEBGL</li><li>3D arrays</li><li>HTML + CSS</li></ul>
             <div class="play-row"><a class="btn main" href="projects/rubiks-cube-simulator/">▶ Play it</a><a class="more" href="https://github.com/2504144/cs30-major-project">See the code →</a></div>
           </div>
         </article>
 
         <article class="project game-minesweeper" id="minesweeper">
-          <img class="shot" src="images/minesweeper.jpg" alt="Screenshot of Minesweeper mid-game with dug cells, numbers and two flags" width="960" height="505" loading="lazy">
+          <img class="shot" src="images/minesweeper.jpg?v=202611280420" alt="Screenshot of Minesweeper on Medium: a 16 by 16 grid with an opened area, numbers and flags" width="960" height="505" loading="lazy">
           <div class="body">
             <div class="when">CS30 grid game · 2025</div>
             <h3>Minesweeper</h3>
-            <p>The classic, rebuilt from scratch. It has a start menu, a controls page, a shovel mode and a flag mode, and a bomb counter. Bombs get placed after your first click, so you never lose on turn one.</p>
+            <p>The classic, rebuilt from scratch. Pick your own grid size and number of bombs, or go with Easy, Medium or Hard. Dig with the shovel, mark bombs with flags, and empty squares open up everything around them. Your first click is always safe, and winning plays a full-screen video.</p>
             <p class="learned"><b>What I learned:</b> playing video in p5.js with createVideo for the win screen, and using numFrames so the explosion only plays once instead of looping forever.</p>
-            <ul class="tags"><li>p5.js</li><li>2D grids</li><li>Video + images</li></ul>
+            <ul class="tags"><li>p5.js</li><li>2D grids</li><li>Video + images</li><li>Game states</li></ul>
             <div class="play-row"><a class="btn main" href="projects/minesweeper/">▶ Play it</a><a class="more" href="https://github.com/2504144/personal-website-khoi/tree/main/projects/minesweeper">See the code →</a></div>
           </div>
         </article>
 
         <article class="project game-maze" id="maze">
-          <img class="shot" src="images/maze.jpg" alt="Screenshot of the maze generator with the player partway through a random maze" width="960" height="505" loading="lazy">
+          <img class="shot" src="images/maze.jpg?v=202611280420" alt="Screenshot of the maze game: the red dot part way through a 20 by 12 maze, with a timer and move counter" width="960" height="505" loading="lazy">
           <div class="body">
             <div class="when">CS30 arrays project · March 2025</div>
             <h3>Maze generator</h3>
-            <p>Every time you load it, a brand new random maze carves itself out right in front of you. A whistle tells you it's ready, then you steer a little player through with the keyboard, and a crowd cheers when you make it out.</p>
+            <p>Pick how big you want it, then watch a brand new random maze carve itself out in front of you. A whistle tells you it's ready, then you steer your red dot from the green start to the yellow finish with W A S D or the arrow keys, racing a timer and move counter. A crowd cheers when you make it out.</p>
             <p class="learned"><b>What I learned:</b> recursive backtracking, which is how the maze gets carved out, plus loading sounds with preload so they're ready the moment you need them.</p>
-            <ul class="tags"><li>p5.js</li><li>Recursion</li><li>Sound</li></ul>
+            <ul class="tags"><li>p5.js</li><li>Recursion</li><li>Sound</li><li>Game states</li></ul>
             <div class="play-row"><a class="btn main" href="projects/maze-generator/">▶ Play it</a><a class="more" href="https://github.com/2504144/personal-website-khoi/tree/main/projects/maze-generator">See the code →</a></div>
           </div>
         </article>
 
         <article class="project game-pong" id="pong">
-          <img class="shot" src="images/pong.jpg" alt="Screenshot of two-player Pong with both paddles and the ball in play" width="960" height="505" loading="lazy">
+          <img class="shot" src="images/pong.jpg?v=202611280420" alt="Screenshot of two-player Pong: rounded glowing paddles, the ball, and the speed counter at x2.2" width="960" height="505" loading="lazy">
           <div class="body">
             <div class="when">CS30 interactive scene · February 2025</div>
             <h3>Two-player Pong</h3>
-            <p>Full-screen Pong for two people on one keyboard (W/S versus the arrow keys), with a start menu and a controls page. My favourite part: scroll your mouse wheel mid-game and the ball speeds up or slows down.</p>
+            <p>Full-screen Pong for two people on one keyboard (W/S versus the arrow keys). The ball gets a little faster every time it hits a paddle, so the longer the rally, the harder it gets. My favourite part: scroll your mouse wheel mid-game and it speeds up even more.</p>
             <p class="learned"><b>What I learned:</b> game states (menu, controls, playing), bouncing physics, and hooking up the mouse wheel as a control.</p>
             <ul class="tags"><li>p5.js</li><li>Game states</li><li>Physics</li></ul>
             <div class="play-row"><a class="btn main" href="projects/pong/">▶ Play it</a><a class="more" href="https://github.com/2504144/personal-website-khoi/tree/main/projects/pong">See the code →</a></div>
