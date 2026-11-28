@@ -189,7 +189,6 @@ nav ul a[aria-current="page"] { background: var(--ink); color: var(--paper); }
 /* ---------- Skills ---------- */
 .skills { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px 40px; margin-top: 28px; }
 .skills h3 { font-size: 26px; margin-bottom: 10px; }
-.skills h3 span { background: linear-gradient(transparent 55%, var(--hi) 55%, var(--hi) 92%, transparent 92%); }
 .skills ul { margin: 0; padding: 0; list-style: none; }
 .skills li { position: relative; padding: 5px 0 5px 34px; font-size: 17px; }
 .skills li::before { /* hand-drawn check box */
