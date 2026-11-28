@@ -32,53 +32,89 @@
     <div class="wrap">
       <div class="drawings-head">
         <h1>My <span class="hl">drawings</span></h1>
-        <p>Pages from my sketchbook, from quick doodles to things I spent way too long on. Tap any drawing to see it bigger.</p>
+        <div>
+          <p>Two sides of my sketchbook: art I make for fun, and technical drawings from school and engineering work. Tap any drawing to see it bigger.</p>
+          <div class="jump">
+            <a class="btn main" href="#personal">Personal art</a>
+            <a class="btn" href="#professional">Professional drawings</a>
+          </div>
+        </div>
       </div>
 
-      <ul class="gallery">
+      <!--
+        HOW TO ADD A DRAWING
+        1. Put the image in a folder called "drawings" next to this file,
+           e.g. drawings/bridge-sketch.jpg
+        2. Add this inside the right gallery (Personal art or Professional drawings),
+           and delete that gallery's empty-page box:
 
-        <!--
-          HOW TO ADD A DRAWING
-          1. Put the image in a folder called "drawings" next to this file,
-             e.g. drawings/bridge-sketch.jpg
-          2. Add this to the gallery (and delete the empty-page box below):
-
-          <li>
-            <a class="polaroid" href="#d1">
-              <img src="drawings/bridge-sketch.jpg" alt="Pencil sketch of a bridge">
-              <b>Bridge sketch</b>
-            </a>
-          </li>
-
-          3. Add this under "VIEWERS" near the bottom, with the same id:
-
-          <div class="viewer" id="d1">
-            <a class="close" href="#" aria-label="Close">×</a>
-            <figure>
-              <img src="drawings/bridge-sketch.jpg" alt="Pencil sketch of a bridge">
-              <figcaption><b>Bridge sketch</b><span>Pencil, 2025</span></figcaption>
-            </figure>
-          </div>
-
-          Use d2, d3, d4 ... for each new drawing.
-        -->
-
-        <li class="empty-page">
-          <svg viewBox="0 0 200 200" aria-hidden="true"><g class="wobble">
-            <path class="pen" d="M30 30h140v140H30z"/>
-            <path class="pinkline" d="M50 120q20-40 45-10t50-30"/>
-            <circle class="fill-hi" cx="140" cy="62" r="14"/>
-            <path class="fill-hi" d="M95 160l55-55 16 16-55 55z"/>
-            <path class="pen" d="M95 160l55-55 16 16-55 55zM95 160l-10 26 26-10"/>
-          </g></svg>
-          <div>
-            <h2>Sketchbook's still loading...</h2>
-            <p>My drawings are coming soon. Each one will be taped up here like a photo on the wall.</p>
-            <p class="note">To add one, put the image in a <code>drawings</code> folder and follow the steps in the comment at the top of this gallery in <code>drawings.html</code>.</p>
-          </div>
+        <li>
+          <a class="polaroid" href="#d1">
+            <img src="drawings/bridge-sketch.jpg" alt="Pencil sketch of a bridge">
+            <b>Bridge sketch</b>
+          </a>
         </li>
 
-      </ul>
+        3. Add this under "VIEWERS" near the bottom, with the same id:
+
+        <div class="viewer" id="d1">
+          <a class="close" href="#" aria-label="Close">×</a>
+          <figure>
+            <img src="drawings/bridge-sketch.jpg" alt="Pencil sketch of a bridge">
+            <figcaption><b>Bridge sketch</b><span>Pencil, 2025</span></figcaption>
+          </figure>
+        </div>
+
+        Use d1, d2, d3 ... for each new drawing (unique across both galleries).
+      -->
+
+      <!-- ===== Personal art ===== -->
+      <section class="art-section" id="personal">
+        <div class="art-head">
+          <h2>Personal art</h2>
+          <p>Doodles, sketches and drawings I make just because I want to.</p>
+        </div>
+        <ul class="gallery">
+          <li class="empty-page">
+            <svg viewBox="0 0 200 200" aria-hidden="true"><g class="wobble">
+              <path class="pen" d="M30 30h140v140H30z"/>
+              <path class="pinkline" d="M50 120q20-40 45-10t50-30"/>
+              <circle class="fill-hi" cx="140" cy="62" r="14"/>
+              <path class="fill-hi" d="M95 160l55-55 16 16-55 55z"/>
+              <path class="pen" d="M95 160l55-55 16 16-55 55zM95 160l-10 26 26-10"/>
+            </g></svg>
+            <div>
+              <h3>Sketchbook's still loading...</h3>
+              <p>My personal art is coming soon. Each piece will be taped up here like a photo on the wall.</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <!-- ===== Professional drawings ===== -->
+      <section class="art-section pro" id="professional">
+        <div class="art-head">
+          <h2>Professional drawings</h2>
+          <p>Technical and engineering drawings: CAD models, orthographic views and drafted designs.</p>
+        </div>
+        <ul class="gallery">
+          <li class="empty-page">
+            <svg viewBox="0 0 200 200" aria-hidden="true"><g class="wobble">
+              <path class="pen" d="M30 30h140v140H30z"/>
+              <path class="pen" d="M55 135V75h50v25h40v35z"/>
+              <path class="blue" d="M55 60h90M55 54v12M145 54v12M160 75v60M154 75h12M154 135h12"/>
+              <circle class="pen" cx="80" cy="105" r="9"/>
+              <path class="fill-hi" d="M120 150h50v20h-50z"/><path class="pen" d="M120 150h50v20h-50z"/>
+            </g></svg>
+            <div>
+              <h3>Drawings coming soon</h3>
+              <p>My technical drawings will go here, framed and labelled with what each one shows.</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <p class="note" style="margin-top:28px">To add a drawing, put the image in a <code>drawings</code> folder and follow the steps in the comment near the top of <code>drawings.html</code>.</p>
     </div>
   </main>
 
