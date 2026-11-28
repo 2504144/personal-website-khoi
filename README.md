@@ -1,2 +1,2 @@
-# personal-website-khoi
+# Personal Website
 Khoi's Personal Website
