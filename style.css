@@ -176,7 +176,7 @@ nav ul a[aria-current="page"] { background: var(--cyan); border-color: var(--cya
 }
 .sticky-note ul { margin: 10px 0 0; padding-left: 0; list-style: none; }
 .sticky-note li { padding: 3px 0; color: var(--lime); }
-.sticky-note li::before { content: "$ "; color: var(--cyan); }
+.sticky-note li::before { content: "- "; color: var(--cyan); }
 
 /* ---------- Projects ---------- */
 .section-head { margin-bottom: 32px; max-width: 660px; }
