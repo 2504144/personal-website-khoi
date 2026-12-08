@@ -6,14 +6,14 @@
   color-scheme: dark;
   --bg: #000000;
   --bg-2: #050505;
-  --grid: rgba(57, 255, 20, .06);
+  --grid: rgba(57, 255, 20, .045);
   --panel: #0b0b0b;
   --line: #1f3a17;
   --ink: #eaffe0;
   --soft: #8fa886;
-  --cyan: #39ff14;
-  --lime: #b6ff5c;
-  --yellow: #39ff14;
+  --cyan: rgba(57, 255, 20, .75);
+  --lime: rgba(182, 255, 92, .75);
+  --yellow: rgba(57, 255, 20, .6);
   --pink: #ff3d8b;
   --mono: "JetBrains Mono", ui-monospace, Menlo, Consolas, monospace;
   --sans: "Space Grotesk", system-ui, sans-serif;
@@ -33,8 +33,8 @@ body {
   background-image:
     linear-gradient(var(--grid) 1px, transparent 1px),
     linear-gradient(90deg, var(--grid) 1px, transparent 1px),
-    linear-gradient(rgba(57, 255, 20, .05) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(57, 255, 20, .05) 1px, transparent 1px);
+    linear-gradient(rgba(57, 255, 20, .035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(57, 255, 20, .035) 1px, transparent 1px);
   background-size: 24px 24px, 24px 24px, 120px 120px, 120px 120px;
 }
 
@@ -172,7 +172,7 @@ nav ul a[aria-current="page"] { background: var(--cyan); border-color: var(--cya
 }
 .sticky-note::after { /* three square window lights */
   content: ""; position: absolute; top: 12px; left: 12px; width: 8px; height: 8px;
-  background: #1a6b0a; box-shadow: 13px 0 0 #2bb80f, 26px 0 0 #39ff14;
+  background: #1a6b0a; box-shadow: 13px 0 0 #219010, 26px 0 0 #2fc512;
 }
 .sticky-note ul { margin: 10px 0 0; padding-left: 0; list-style: none; }
 .sticky-note li { padding: 3px 0; color: var(--lime); }
@@ -348,3 +348,6 @@ code { font: 500 14px var(--mono); padding: 1px 7px; border: 1px solid var(--lin
   .polaroid, .btn, .project .more, nav ul a, .contact-card .links a, .copy-btn { transition: none; }
   .polaroid:hover, .btn:hover, .project .more:hover, .contact-card .links a:hover, .copy-btn:hover { transform: none; }
 }
+
+/* softer contact text: the black boxes keep a solid lime label so it stays readable */
+.contact-card .links small, .copy-btn:hover { color: rgba(57, 255, 20, .85); }
