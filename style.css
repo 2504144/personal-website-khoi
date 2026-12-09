@@ -566,3 +566,8 @@ input[type="range"] { accent-color: #39ff14; width: 100%; min-width: 140px; }
 .video-layout { grid-template-columns: minmax(0, 300px) minmax(0, 1fr); max-width: 880px; }
 .video-layout .video-embed { max-width: 300px; }
 .video-layout video { max-height: 70vh; }
+
+/* reflection video at 600px wide (twice the previous size), list below it */
+.video-layout { grid-template-columns: minmax(0, 1fr); max-width: 600px; }
+.video-layout .video-embed { max-width: 600px; width: 100%; }
+.video-layout video { max-height: none; }
