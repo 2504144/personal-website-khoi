@@ -14,7 +14,7 @@
 
   <nav aria-label="Main">
     <div class="wrap">
-      <a class="logo" href="index.html">Khoi's Website</a>
+      <a class="logo" href="index.html">Khoi Tran</a>
       <ul>
         <li><a href="index.html">About Me</a></li>
         <li><a href="design.html" aria-current="page">Design Project</a></li>
@@ -34,10 +34,10 @@
         <p class="kicker">APSC 169 · UBC Okanagan · Fall 2026</p>
         <h1>Design Project</h1>
         <div class="intro">
-          <p><b>Helping drought-hit farms grow crops with less water.</b> My team of five designed and tested two ideas, a mushroom-root (mycelium) soil layer that holds water in, and a smart drip system that only waters when the soil is dry, then combined them into one system.</p>
+          <p><b>Reducing agricultural water use during drought.</b> My team of five designed and tested two concepts, a mycelium (mushroom root) soil layer that retains moisture and a sensor-controlled drip irrigation system that waters only when the soil is dry, then combined them into a single system.</p>
           <div class="cta">
-            <a class="btn main" href="#evolution">Follow the design</a>
-            <a class="btn" href="#final">Jump to the final design</a>
+            <a class="btn main" href="#evolution">Design process</a>
+            <a class="btn" href="#final">Final design</a>
           </div>
         </div>
 
@@ -53,11 +53,11 @@
     <!-- ===== Summary: why / what / how ===== -->
     <section class="band tight" id="summary">
       <div class="wrap">
-        <h2>The project in 30 seconds</h2>
+        <h2>Project overview</h2>
         <div class="wwh">
-          <div class="panel"><span class="tag-label">Why · objective</span><h3>Droughts waste water</h3><p>El Niño droughts leave BC farms short on water. Sprinklers lose a lot of it to evaporation and over-watering. We set out to cut how much water crops need.</p></div>
-          <div class="panel"><span class="tag-label">How · process</span><h3>Test the riskiest parts first</h3><p>Instead of building everything at once, we picked the two ideas we were least sure about and built a small prototype to test each one.</p></div>
-          <div class="panel"><span class="tag-label">What · outcome</span><h3>Two working prototypes</h3><p>Mycelium soil lost <b>48% less water</b> than normal soil in 7 days, and our Arduino drip system switched the pump on and off by itself. We combined both.</p></div>
+          <div class="panel"><span class="tag-label">Why · objective</span><h3>Reduce water demand</h3><p>El Niño-driven droughts leave BC farms short on water, and conventional sprinklers lose much of it to evaporation and over-watering. Our objective was to reduce the water crops require.</p></div>
+          <div class="panel"><span class="tag-label">How · process</span><h3>Prototype the riskiest assumptions</h3><p>Rather than building the full system at once, we identified the two least certain concepts and built a focused prototype to test each.</p></div>
+          <div class="panel"><span class="tag-label">What · outcome</span><h3>Two validated prototypes</h3><p>The mycelium sample lost <b>48% less water</b> than standard soil over 7 days, and the Arduino drip system switched the pump automatically. Both were combined in the final design.</p></div>
         </div>
       </div>
     </section>
@@ -66,12 +66,12 @@
     <section class="band tight" id="evolution">
       <div class="wrap">
         <h2>How the design evolved</h2>
-        <p class="note">Four stages, from the problem to the final prototype. Click a stage to jump to it.</p>
+        <p class="note">Four stages, from problem definition to final prototype. Select a stage to go to it.</p>
         <ol class="evo">
-          <li><a href="#problem"><span class="step-no">01</span><b>Problem + concept</b><small>Set the specs, pick the riskiest ideas</small></a></li>
-          <li><a href="#prototype-1"><span class="step-no">02</span><b>Prototype 1</b><small>Does mycelium hold water?</small></a></li>
-          <li><a href="#prototype-2"><span class="step-no">03</span><b>Prototype 2</b><small>Can a sensor control the pump?</small></a></li>
-          <li><a href="#final"><span class="step-no">04</span><b>Final design</b><small>Both working together</small></a></li>
+          <li><a href="#problem"><span class="step-no">01</span><b>Problem + concept</b><small>Define specifications and key risks</small></a></li>
+          <li><a href="#prototype-1"><span class="step-no">02</span><b>Prototype 1</b><small>Mycelium water retention</small></a></li>
+          <li><a href="#prototype-2"><span class="step-no">03</span><b>Prototype 2</b><small>Sensor-controlled irrigation</small></a></li>
+          <li><a href="#final"><span class="step-no">04</span><b>Final design</b><small>Integrated system</small></a></li>
         </ol>
       </div>
     </section>
@@ -87,10 +87,10 @@
         <div class="design-grid">
           <figure class="fig video-fig">
             <video src="design/water-drop.mp4?v=202612081940" autoplay muted loop playsinline aria-label="Animation of a single water drop falling and rippling out"></video>
-            <figcaption>Every drop counts: in a drought, the goal is to get each drop of water into the soil and keep it there.</figcaption>
+            <figcaption>The design goal: deliver each drop of water to the soil and keep it there, rather than losing it to evaporation or runoff.</figcaption>
           </figure>
           <div class="views">
-            <div class="view plain"><span class="tag-label">In plain words</span><p>Our full concept had several parts, like shade netting and collecting water from the air. We couldn't build it all at once, so we chose the two parts that would sink the whole idea if they didn't work, and tested those first.</p></div>
+            <div class="view plain"><span class="tag-label">In plain words</span><p>Our full concept included several components, such as shade netting and atmospheric water collection. Since the whole system could not be built at once, we prioritized the two components the design depended on most and tested those first.</p></div>
             <div class="view eng"><span class="tag-label">Design specifications</span>
               <table class="spec">
                 <thead><tr><th>Spec</th><th>Target</th></tr></thead>
@@ -110,19 +110,19 @@
       <section class="art-section" id="prototype-1">
         <div class="art-head">
           <h2><span class="num">02</span> Prototype 1: Mycelium</h2>
-          <p>Riskiest assumption: a mycelium network holds much more water than normal soil.</p>
+          <p>Riskiest assumption: a mycelium network retains significantly more water than standard soil.</p>
         </div>
         <div class="design-grid">
           <figure class="fig">
             <img src="design/prototype1-diagram.jpg?v=202612081940" alt="Diagram of the two test cups: Group B with 50 grams of control soil, and Group A with 50 grams of mycelium and mulch, both watered the same amount" loading="lazy">
-            <figcaption>My low-fidelity sketch of the test: two identical cups, 50 g of soil (control) vs 50 g of mycelium, each given the same water.</figcaption>
+            <figcaption>My low-fidelity sketch of the test: two identical cups containing 50 g of soil (control) and 50 g of mycelium, each given the same amount of water.</figcaption>
           </figure>
           <div class="views">
-            <div class="view plain"><span class="tag-label">In plain words</span><p>Mycelium is the root network of mushrooms. We watered a cup of it and a cup of normal soil the same amount, then weighed both every day for a week. Whatever weight disappeared was water that dried up.</p></div>
+            <div class="view plain"><span class="tag-label">In plain words</span><p>Mycelium is the root network of mushrooms. We gave a cup of mycelium and a cup of ordinary soil the same amount of water, then weighed both daily for a week. Any weight lost was water that had evaporated.</p></div>
             <div class="view eng"><span class="tag-label">For engineers</span>
               <ul class="checks">
                 <li><b>Type:</b> physical, focused prototype</li>
-                <li><b>Why physical:</b> evaporation from soil is hard to simulate in CAD, so we measured real mass</li>
+                <li><b>Rationale:</b> soil evaporation is difficult to simulate in CAD, so we measured real mass</li>
                 <li><b>Method:</b> 50.0 g samples, equal water, weighed daily on a 0.1 g scale, same room conditions</li>
               </ul>
             </div>
@@ -145,12 +145,12 @@
             <label class="day-pick">Day <output id="day-out">7</output><input type="range" id="day" min="0" max="7" value="7" aria-label="Pick a day to see the weights"></label>
           </div>
           <svg id="moisture-chart" viewBox="0 0 1000 340" role="img" aria-label="Line chart of total weight over 7 days. Both cups start at 87.0 grams. Control soil falls to 71.5 grams; mycelium only falls to 79.0 grams."></svg>
-          <figcaption>Interactive: drag the slider to see each day's weights. Both cups started at 87.0 g. By Day 7 the soil had lost 15.5 g of water and the mycelium only 8.0 g, so mycelium lost about 48% less water.</figcaption>
+          <figcaption>Interactive: use the slider to view each day's measurements. Both samples started at 87.0 g. By Day 7 the soil had lost 15.5 g of water and the mycelium 8.0 g, a reduction of about 48%.</figcaption>
         </figure>
 
         <div class="callout">
           <span class="tag-label">Key decision + limitation</span>
-          <p>The result was strong enough to keep mycelium in the design. But it was one 7-day trial indoors, so longer outdoor tests with repeats are needed before using it on a real farm.</p>
+          <p>The result justified keeping mycelium in the design. However, it was a single 7-day indoor trial; longer outdoor trials with repeated samples are required before field use.</p>
         </div>
       </section>
 
@@ -158,11 +158,11 @@
       <section class="art-section" id="prototype-2">
         <div class="art-head">
           <h2><span class="num">03</span> Prototype 2: Smart drip</h2>
-          <p>Riskiest assumption: we can wire and code it without destroying our $110 kit.</p>
+          <p>Riskiest assumption: the system can be wired and programmed without damaging the $110 component kit.</p>
         </div>
         <div class="design-grid">
           <div class="views">
-            <div class="view plain"><span class="tag-label">In plain words</span><p>A sensor in the soil checks how wet it is every second. When the soil gets dry, a small computer (an Arduino) turns on a pump that drips water right at the roots, then turns it off once the soil is wet again. No water is wasted on soil that doesn't need it.</p></div>
+            <div class="view plain"><span class="tag-label">In plain words</span><p>A sensor in the soil measures its moisture every second. When the soil becomes dry, a small microcontroller (an Arduino) switches on a pump that delivers water directly to the roots, then switches it off once the soil is moist again. Water is applied only where and when it is needed.</p></div>
             <div class="view eng"><span class="tag-label">For engineers</span>
               <ul class="checks">
                 <li><b>Parts:</b> Arduino Nano V3, capacitive moisture sensor (3.3 to 5.5 V), 5 V relay, 5 V submersible pump</li>
@@ -171,14 +171,14 @@
               </ul>
             </div>
           </div>
-          <figure class="fig"><img src="design/circuit.jpg?v=202612081940" alt="Simulated circuit with the Arduino Nano, relay, battery, pump and moisture sensor wired together" loading="lazy"><figcaption>Virtual prototype: we wired the full circuit in a simulator first. One wrong wire could short the board, so this let us build the real one without losing any parts.</figcaption></figure>
+          <figure class="fig"><img src="design/circuit.jpg?v=202612081940" alt="Simulated circuit with the Arduino Nano, relay, battery, pump and moisture sensor wired together" loading="lazy"><figcaption>Virtual prototype: the complete circuit was built in a simulator first. Since a single wiring error could damage the board, this allowed the physical build to proceed without component losses.</figcaption></figure>
         </div>
 
         <!-- interactive sensor demo -->
         <div class="fig demo" id="demo">
           <div class="demo-controls">
-            <span class="tag-label">Try it: how the code decides</span>
-            <p>Drag to dry out the soil. Our code turns the pump on once the sensor reading goes above <b>350</b>.</p>
+            <span class="tag-label">Interactive: control logic</span>
+            <p>Move the slider to simulate drying soil. The code activates the pump when the sensor reading exceeds <b>350</b>.</p>
             <label>Soil <span class="demo-ends"><span>wet</span><span>dry</span></span>
               <input type="range" id="soil" min="0" max="620" value="0" aria-label="Soil dryness reading">
             </label>
@@ -194,17 +194,17 @@
             <rect x="20" y="40" width="70" height="44" fill="#0e6377"/><text x="55" y="66" fill="#fff" font-size="12" text-anchor="middle" font-family="monospace">ARDUINO</text>
             <path d="M90 62 H166" stroke="#39ff14" stroke-width="2" fill="none" stroke-dasharray="4 3"/>
           </svg>
-          <p class="demo-cap">Interactive model of our Arduino logic. In real testing the sensor read <b>0</b> in wet soil and about <b>500 to 620</b> when dry.</p>
+          <p class="demo-cap">Interactive model of the Arduino control logic. In testing, the sensor read <b>0</b> in wet soil and approximately <b>500 to 620</b> when dry.</p>
         </div>
 
         <div class="fig-row">
-          <figure class="fig"><img src="design/sensor-readings.jpg?v=202612081940" alt="Two serial monitor windows: sensor value 0 when wet, and values around 500 to 600 when dry" loading="lazy"><figcaption>Test result: the Arduino's live readings. Wet soil reads 0 (left). Out of the soil the values jump to around 500 to 620 (right), and the pump switched on, just as designed.</figcaption></figure>
-          <figure class="fig"><img src="design/case-blueprint.jpg?v=202612081940" alt="Fusion 360 drawing of the protective case with top, side and section views" loading="lazy"><figcaption>Durability: a Fusion 360 drawing of a sealed plastic case to keep the electronics safe from water, dirt and animals. It's planned to be 3D printed.</figcaption></figure>
+          <figure class="fig"><img src="design/sensor-readings.jpg?v=202612081940" alt="Two serial monitor windows: sensor value 0 when wet, and values around 500 to 600 when dry" loading="lazy"><figcaption>Test result: live sensor readings from the Arduino. Wet soil reads 0 (left); once removed from the soil, readings rise to approximately 500 to 620 (right) and the pump activates as designed.</figcaption></figure>
+          <figure class="fig"><img src="design/case-blueprint.jpg?v=202612081940" alt="Fusion 360 drawing of the protective case with top, side and section views" loading="lazy"><figcaption>Durability: Fusion 360 drawing of a sealed plastic enclosure that protects the electronics from water, dirt and animals. It is planned for 3D printing.</figcaption></figure>
         </div>
 
         <div class="callout">
           <span class="tag-label">Challenge</span>
-          <p>Arduino was new to our team. We used an AI assistant (Gemini) to help write the code and explain how Arduino works, then spent hours testing and adjusting it until it ran. Readings every second also made the data hard to chart, so we captured the wet and dry readings as screenshots.</p>
+          <p>Arduino was new to our team. We used an AI assistant (Gemini) to help develop the code and explain how Arduino programming works, then spent several hours testing and refining it until it ran reliably. Because the sensor reports every second, the data was difficult to chart, so we recorded representative wet and dry readings instead.</p>
         </div>
       </section>
 
@@ -216,18 +216,18 @@
         </div>
         <figure class="fig wide">
           <img src="design/final-diagram.jpg?v=202612081940" alt="Diagram of the final system: a water reservoir and pump feed tubing with a drip nozzle over each of four mycelium-and-soil cups; each cup has a moisture sensor wired to an Arduino Nano, which controls the pump through a relay and reports to a laptop" loading="lazy">
-          <figcaption>My diagram of the final prototype. One pump draws from a reservoir and feeds a drip nozzle over each pot. Every pot has mycelium in its soil and its own moisture sensor (colour-coded wires), all read by one Arduino that switches the pump through a relay.</figcaption>
+          <figcaption>My diagram of the final prototype. A single pump draws from a reservoir and feeds a drip nozzle above each pot. Each pot contains mycelium-treated soil and its own moisture sensor (colour-coded wires), all monitored by one Arduino that controls the pump through a relay.</figcaption>
         </figure>
 
         <div class="design-grid">
           <div class="views">
-            <div class="view plain"><span class="tag-label">In plain words</span><p>The drip system makes sure water only goes in when the soil is dry. The mycelium makes sure that water stays in the soil instead of drying up. Each part fixes a different half of the problem, so together they save more water than either one alone.</p></div>
+            <div class="view plain"><span class="tag-label">In plain words</span><p>The drip system ensures water is applied only when the soil is dry, and the mycelium ensures that water stays in the soil rather than evaporating. Each component addresses a different part of the problem, so together they save more water than either alone.</p></div>
           </div>
           <div class="views">
             <div class="view eng"><span class="tag-label">Specs check</span>
               <table class="spec score">
                 <tbody>
-                  <tr><td>Concise water distribution</td><td><span class="ok">Met</span> pump runs only when dry</td></tr>
+                  <tr><td>Concise water distribution</td><td><span class="ok">Met</span> pump operates only when soil is dry</td></tr>
                   <tr><td>Evaporation barrier</td><td><span class="ok">Met</span> 48% less water lost</td></tr>
                   <tr><td>Environmental durability</td><td><span class="part">Partly</span> case designed, not yet field-tested</td></tr>
                   <tr><td>Passive water harvesting</td><td><span class="todo">Next</span> not tested yet</td></tr>
@@ -242,7 +242,7 @@
             <h3>What's next</h3>
             <ul class="checks">
               <li>Longer, repeated outdoor trials in real farm soil</li>
-              <li>More sensors spread across a field, feeding one pump</li>
+              <li>Scale to multiple sensors across a field, served by one pump</li>
               <li>3D print and weather-test the protective case</li>
               <li>Add shade netting to protect the mycelium from sun and heat</li>
             </ul>
@@ -255,7 +255,7 @@
               <li>Co-wrote the script for our project video</li>
               <li>External communications lead for Report 4</li>
             </ul>
-            <p class="note">Want to see how I reflected on this project? <a href="reflection.html">Watch my reflection.</a></p>
+            <p class="note">See my <a href="reflection.html">personal reflection</a> on this project.</p>
           </div>
         </div>
       </section>

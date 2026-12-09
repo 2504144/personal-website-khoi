@@ -17,7 +17,7 @@
 
   <nav aria-label="Main">
     <div class="wrap">
-      <a class="logo" href="index.html">Khoi's Website</a>
+      <a class="logo" href="index.html">Khoi Tran</a>
       <ul>
         <li><a href="index.html">About Me</a></li>
         <li><a href="design.html">Design Project</a></li>
@@ -32,12 +32,12 @@
   <main class="band">
     <div class="wrap">
       <div class="drawings-head">
-        <h1>My drawings</h1>
+        <h1>Drawings</h1>
         <div>
-          <p>Two sides of my sketchbook: art I make for fun, and technical drawings from school and engineering work. Tap any drawing to see it bigger.</p>
+          <p>A collection of my technical drawings from engineering coursework and my personal artwork. Select any drawing to view it at full size.</p>
           <div class="jump">
-            <a class="btn main" href="#personal">Personal art</a>
-            <a class="btn" href="#professional">Professional drawings</a>
+            <a class="btn main" href="#professional">Technical drawings</a>
+            <a class="btn" href="#personal">Personal art</a>
           </div>
         </div>
       </div>
@@ -66,14 +66,36 @@
           </figure>
         </div>
 
-        Use d1, d2, d3 ... for each new drawing (unique across both galleries).
+        Use d3, d4, d5 ... for each new drawing (d1 and d2 are already used).
       -->
+
+      <!-- ===== Professional drawings ===== -->
+      <section class="art-section pro" id="professional">
+        <div class="art-head">
+          <h2>Technical drawings</h2>
+          <p>System diagrams and engineering drawings from my coursework.</p>
+        </div>
+        <ul class="gallery">
+          <li>
+            <a class="polaroid" href="#d1">
+              <img src="design/final-diagram.jpg?v=202612081940" alt="System diagram of the final drip irrigation prototype with four mycelium-filled pots, moisture sensors, an Arduino Nano, relay and pump" loading="lazy">
+              <b>Irrigation system diagram</b>
+            </a>
+          </li>
+          <li>
+            <a class="polaroid" href="#d2">
+              <img src="design/prototype1-diagram.jpg?v=202612081940" alt="Test setup diagram comparing a cup of control soil with a cup of mycelium and mulch" loading="lazy">
+              <b>Mycelium test setup</b>
+            </a>
+          </li>
+        </ul>
+      </section>
 
       <!-- ===== Personal art ===== -->
       <section class="art-section" id="personal">
         <div class="art-head">
           <h2>Personal art</h2>
-          <p>Doodles, sketches and drawings I make just because I want to.</p>
+          <p>Sketches and illustrations created outside of coursework.</p>
         </div>
         <ul class="gallery">
           <li class="empty-page">
@@ -85,41 +107,33 @@
               <path class="pen" d="M95 160l55-55 16 16-55 55zM95 160l-10 26 26-10"/>
             </g></svg>
             <div>
-              <h3>Sketchbook's still loading...</h3>
-              <p>My personal art is coming soon. Each piece will show up here in its own frame.</p>
+              <h3>In progress</h3>
+              <p>Personal artwork will be added to this section.</p>
             </div>
           </li>
         </ul>
       </section>
 
-      <!-- ===== Professional drawings ===== -->
-      <section class="art-section pro" id="professional">
-        <div class="art-head">
-          <h2>Professional drawings</h2>
-          <p>Technical and engineering drawings: CAD models, orthographic views and drafted designs.</p>
-        </div>
-        <ul class="gallery">
-          <li class="empty-page">
-            <svg viewBox="0 0 200 200" aria-hidden="true"><g class="wobble">
-              <path class="pen" d="M30 30h140v140H30z"/>
-              <path class="pen" d="M55 135V75h50v25h40v35z"/>
-              <path class="blue" d="M55 60h90M55 54v12M145 54v12M160 75v60M154 75h12M154 135h12"/>
-              <circle class="pen" cx="80" cy="105" r="9"/>
-              <path class="fill-hi" d="M120 150h50v20h-50z"/><path class="pen" d="M120 150h50v20h-50z"/>
-            </g></svg>
-            <div>
-              <h3>Drawings coming soon</h3>
-              <p>My technical drawings will go here, framed and labelled with what each one shows.</p>
-            </div>
-          </li>
-        </ul>
-      </section>
 
-      <p class="note" style="margin-top:28px">To add a drawing, put the image in a <code>drawings</code> folder and follow the steps in the comment near the top of <code>drawings.html</code>.</p>
     </div>
   </main>
 
   <!-- VIEWERS: one enlarged view per drawing -->
+
+  <div class="viewer" id="d1">
+    <a class="close" href="#" aria-label="Close">×</a>
+    <figure>
+      <img src="design/final-diagram.jpg?v=202612081940" alt="System diagram of the final drip irrigation prototype">
+      <figcaption><b>Irrigation system diagram</b><span>APSC 169 final prototype · 2026</span></figcaption>
+    </figure>
+  </div>
+  <div class="viewer" id="d2">
+    <a class="close" href="#" aria-label="Close">×</a>
+    <figure>
+      <img src="design/prototype1-diagram.jpg?v=202612081940" alt="Test setup diagram for the mycelium water retention prototype">
+      <figcaption><b>Mycelium test setup</b><span>APSC 169 Prototype 1 · 2026</span></figcaption>
+    </figure>
+  </div>
 
   <footer>
     <div class="wrap"><span>Made by <b>Khoi Tran</b> from Saskatoon</span><span>© 2026</span></div>
