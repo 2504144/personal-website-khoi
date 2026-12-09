@@ -561,3 +561,8 @@ input[type="range"] { accent-color: #39ff14; width: 100%; min-width: 140px; }
 .covers li::marker { color: var(--cyan); font-family: var(--mono); font-weight: 700; }
 .covers b { display: block; color: var(--ink); font-family: var(--mono); text-transform: uppercase; font-size: 14px; letter-spacing: .04em; }
 @media (max-width: 760px) { .video-layout { grid-template-columns: minmax(0, 1fr); } .video-layout .video-embed { margin: 0 auto; } }
+
+/* smaller reflection video */
+.video-layout { grid-template-columns: minmax(0, 300px) minmax(0, 1fr); max-width: 880px; }
+.video-layout .video-embed { max-width: 300px; }
+.video-layout video { max-height: 70vh; }
