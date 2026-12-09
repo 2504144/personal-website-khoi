@@ -3,29 +3,25 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Khoi Tran</title>
+  <title>Khoi Tran | About Me</title>
+  <meta name="description" content="Khoi Tran: first-year engineering student at UBC Okanagan. ePortfolio with my APSC 169 design project, reflection, coding projects and drawings.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=202612080130">
+  <link rel="stylesheet" href="style.css?v=202612081940">
 </head>
 <body>
 
-  <!-- shared "hand-drawn wobble" filter for every doodle -->
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-    <filter id="wobble"><feTurbulence type="fractalNoise" baseFrequency="0.025" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="4"/></filter>
-  </svg>
-
   <nav aria-label="Main">
     <div class="wrap">
-      <a class="logo" href="#top">Khoi's Website</a>
+      <a class="logo" href="index.html">Khoi's Website</a>
       <ul>
-        <li><a href="#about">About</a></li>
-        <li><a href="design.html">Design</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#skills">Skills</a></li>
+        <li><a href="index.html" aria-current="page">About Me</a></li>
+        <li><a href="design.html">Design Project</a></li>
+        <li><a href="reflection.html">Reflection</a></li>
+        <li><a href="index.html#projects">Coding</a></li>
         <li><a href="drawings.html">Drawings</a></li>
-        <li><a href="#contact">Contact</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
       </ul>
     </div>
   </nav>
@@ -36,63 +32,114 @@
       <p class="kicker">First Year Engineering · UBC Okanagan</p>
       <h1>Khoi Tran</h1>
       <div class="intro">
-        <p>I grew up in Saskatoon and I'm now studying applied science. When I'm not in class I'm usually building something: a game, a little simulation, or a drawing in my sketchbook. This is where I keep all of it.</p>
+        <p>I'm a first-year engineering student at UBC Okanagan, originally from Saskatoon, Saskatchewan. I like figuring out how things work and then building my own version, from a 3D Rubik's Cube in code to a self-watering, drought-proof garden run by an Arduino.</p>
         <div class="cta">
-          <a class="btn main" href="#projects">My Projects</a>
-          <a class="btn" href="#contact">Contact information</a>
+          <a class="btn main" href="design.html">See my design project</a>
+          <a class="btn" href="#contact">Contact me</a>
         </div>
       </div>
 
-      <ul class="doodles">
+      <!-- the three parts of my ePortfolio -->
+      <ul class="portfolio-cards">
         <li>
-          <a class="polaroid game-cube" href="#cube">
+          <a class="polaroid" href="design.html">
+            <img src="images/design-thumb.jpg?v=202612081940" alt="My diagram of the final drip irrigation system with mycelium-filled pots">
+            <span class="card-text"><b>Design Project</b><small>APSC 169: helping drought-hit farms use less water</small></span>
+          </a>
+        </li>
+        <li>
+          <a class="polaroid" href="reflection.html">
+            <img src="images/reflection-thumb.jpg?v=202612081940" alt="A water drop rippling on a calm surface">
+            <span class="card-text"><b>Reflection</b><small>What I learned and what I'll do next</small></span>
+          </a>
+        </li>
+        <li>
+          <a class="polaroid game-cube" href="#projects">
             <img src="images/cube-thumb.jpg?v=202611280420" alt="The Rubik's Cube simulator with a scrambled cube mid-turn">
-            <b>Rubik's Cube sim</b>
-          </a>
-        </li>
-        <li>
-          <a class="polaroid game-minesweeper" href="#minesweeper">
-            <img src="images/minesweeper-thumb.jpg?v=202611280420" alt="Minesweeper mid-game on a 16 by 16 grid with flags placed">
-            <b>Minesweeper</b>
-          </a>
-        </li>
-        <li>
-          <a class="polaroid game-maze" href="#maze">
-            <img src="images/maze-thumb.jpg?v=202611280420" alt="A random maze with the red player dot partway through and a trail behind it">
-            <b>Maze generator</b>
-          </a>
-        </li>
-        <li>
-          <a class="polaroid game-pong" href="#pong">
-            <img src="images/pong-thumb.jpg?v=202611280420" alt="Pong with rounded glowing paddles and the ball in play">
-            <b>Two-player Pong</b>
+            <span class="card-text"><b>Coding projects</b><small>Four games you can play in your browser</small></span>
           </a>
         </li>
       </ul>
     </div>
   </header>
 
-  <!-- ===== About ===== -->
+  <!-- ===== Bio ===== -->
   <section class="band" id="about">
     <div class="wrap about">
       <div class="about-side">
         <div>
-          <h2>A bit about me</h2>
+          <h2>About me</h2>
           <p class="kicker hometown">From Saskatoon, Saskatchewan</p>
         </div>
         <div class="sticky-note">
           Right now I'm:
           <ul>
-            <li>studying applied science</li>
-            <li>building stuff in JavaScript</li>
+            <li>studying engineering at UBC Okanagan</li>
+            <li>building stuff in JavaScript and Arduino</li>
             <li>filling up a sketchbook</li>
           </ul>
         </div>
       </div>
       <div>
-        <p>I'm from Saskatoon, the City of Bridges. Growing up around all those bridges over the river probably has something to do with why I ended up in applied science. I like figuring out how things work, and then trying to build my own version.</p>
-        <p>I really got into coding in Computer Science 30, where I made games in p5.js. Some of them came out great, some taught me a lot by breaking, and my Rubik's Cube project taught me both at the same time.</p>
-        <p>Outside of code I like to draw, so there's a whole <a href="drawings.html">drawings page</a> too.</p>
+        <p class="lead">I'm a first-year engineering student who enjoys the whole path from idea to working prototype: sketching it out, building it, testing it, and fixing what breaks.</p>
+        <p>Before university I taught myself a lot through code. In Computer Science 30 I built four games in JavaScript, including a 3D Rubik's Cube simulator, and I still keep improving them. At UBC Okanagan I've added hands-on engineering to that: in APSC 169 my team of five designed a water-saving system for drought-hit farms, where I made the technical diagrams and helped write our reports and video.</p>
+        <p>I'm at my best when I'm turning a messy idea into something clear, whether that's a diagram the whole team can build from or code that's easy to follow.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Why engineering ===== -->
+  <section class="band" id="why">
+    <div class="wrap why">
+      <div>
+        <h2>Why engineering</h2>
+      </div>
+      <div class="why-cards">
+        <div class="panel"><span class="step-no">01</span><h3>I grew up in the City of Bridges</h3><p>Saskatoon is full of bridges over the South Saskatchewan River. Crossing them all the time made me curious about how something that big gets designed to hold up for a hundred years.</p></div>
+        <div class="panel"><span class="step-no">02</span><h3>I like building things that work</h3><p>Coding showed me how good it feels when something you planned out actually runs. Engineering lets me do that with real, physical things too.</p></div>
+        <div class="panel"><span class="step-no">03</span><h3>I want my work to help people</h3><p>Our APSC 169 project was about farms running out of water. Seeing how a sensor, a pump and some mushroom roots could help with a real problem is the kind of work I want to keep doing.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Journey ===== -->
+  <section class="band" id="journey">
+    <div class="wrap">
+      <h2>My journey so far</h2>
+      <ol class="timeline">
+        <li><span class="t-when">Growing up</span><h3>Saskatoon, Saskatchewan</h3><p>Always taking things apart, drawing, and asking how things work.</p></li>
+        <li><span class="t-when">2025</span><h3>Computer Science 30</h3><p>Built four games in JavaScript and p5.js: a 3D Rubik's Cube, Minesweeper, a maze generator and Pong. <a href="#projects">Play them below.</a></p></li>
+        <li><span class="t-when">Fall 2026</span><h3>Engineering at UBC Okanagan</h3><p>Started first-year engineering in the Faculty of Applied Science.</p></li>
+        <li class="now"><span class="t-when">Fall 2026</span><h3>APSC 169 design project</h3><p>Designed and tested a mycelium soil layer and an Arduino drip system with my team. <a href="design.html">See the project.</a></p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ===== Skills ===== -->
+  <section class="band" id="skills">
+    <div class="wrap">
+      <h2>Skills</h2>
+      <div class="skills">
+        <div><h3>Engineering design</h3><ul><li>Prototyping and testing</li><li>Technical diagrams</li><li>Arduino, sensors and relays</li><li>Technical report writing</li></ul></div>
+        <div><h3>Coding</h3><ul><li>JavaScript, HTML and CSS</li><li>p5.js, including 3D (WEBGL)</li><li>Git and GitHub</li><li>Recursion, 2D and 3D arrays</li></ul></div>
+        <div><h3>Working with people</h3><ul><li>Team of five, rotating roles</li><li>External communications lead</li><li>Script writing for our video</li><li>Explaining ideas visually</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Goals + interests ===== -->
+  <section class="band" id="goals">
+    <div class="wrap design-grid">
+      <div class="panel goal">
+        <h2>Where I'm headed</h2>
+        <p>I'm still in first year, so I'm exploring which engineering discipline fits me best. What I already know: I want to work where hardware and code meet, building systems that sense the world and react to it, like the smart irrigation system from my design project.</p>
+        <p>Long term, I'd like to work on projects that make everyday things more sustainable, using less water, less energy and less waste.</p>
+      </div>
+      <div class="panel goal">
+        <h2>Outside of class</h2>
+        <p><b>Drawing.</b> I keep a sketchbook, and sketching is also how I plan my projects. See my <a href="drawings.html">drawings page</a>.</p>
+        <p><b>Puzzles.</b> I like Rubik's Cubes enough that I built one in code.</p>
+        <p><b>Making games.</b> I keep improving my old games and adding features, just for fun.</p>
       </div>
     </div>
   </section>
@@ -101,7 +148,7 @@
   <section class="band" id="projects">
     <div class="wrap">
       <div class="section-head">
-        <h2>My Projects</h2>
+        <h2>Coding projects</h2>
         <p class="note">All made with JavaScript and p5.js. Hit "Play it" to try any of them in your browser, check out the code on <a href="https://github.com/2504144">my GitHub</a>, or see <a href="https://2504144.github.io/">all my CS30 class work</a>.</p>
       </div>
 
@@ -159,24 +206,12 @@
     </div>
   </section>
 
-  <!-- ===== Skills ===== -->
-  <section class="band" id="skills">
-    <div class="wrap">
-      <h2>Things I can do</h2>
-      <div class="skills">
-        <div><h3>Languages</h3><ul><li>JavaScript</li><li>HTML</li><li>CSS</li></ul></div>
-        <div><h3>Tools</h3><ul><li>p5.js and p5.sound</li><li>3D with WEBGL</li><li>Git and GitHub</li></ul></div>
-        <div><h3>Ideas I've used</h3><ul><li>2D and 3D arrays</li><li>Recursive backtracking</li><li>Object-oriented code</li></ul></div>
-      </div>
-    </div>
-  </section>
-
   <!-- ===== Contact ===== -->
   <section class="band" id="contact">
     <div class="wrap contact-card">
       <div>
-        <h2>Contact information</h2>
-        <p>Want to team up on something, ask how I built one of these, or just talk Rubik's Cubes? Send me a message, I'd love to hear from you.</p>
+        <h2>Let's talk</h2>
+        <p>Looking for a teammate, have a question about one of my projects, or want to talk Rubik's Cubes? Send me an email, I'd love to hear from you.</p>
       </div>
       <div class="links">
         <div class="email-row">
