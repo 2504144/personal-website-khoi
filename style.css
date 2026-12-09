@@ -576,3 +576,9 @@ input[type="range"] { accent-color: #39ff14; width: 100%; min-width: 140px; }
 .video-layout { grid-template-columns: minmax(0, 450px) minmax(0, 1fr); max-width: 1000px; }
 .video-layout .video-embed { max-width: 450px; }
 @media (max-width: 760px) { .video-layout { grid-template-columns: minmax(0, 1fr); } }
+
+/* reflection video in a standard 16:9 player (like YouTube), black bars on the sides, list below */
+.video-layout { grid-template-columns: minmax(0, 1fr); max-width: 960px; }
+.video-layout .video-embed { max-width: 960px; width: 100%; }
+.video-layout video { width: 100%; aspect-ratio: 16 / 9; max-height: none; object-fit: contain; background: #000; }
+@media (max-width: 760px) { .video-layout { grid-template-columns: minmax(0, 1fr); } }
