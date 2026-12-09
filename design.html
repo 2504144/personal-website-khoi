@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=202612082335">
+  <link rel="stylesheet" href="style.css?v=202612091545">
 </head>
 <body>
 
@@ -85,7 +85,7 @@
         </div>
         <div class="design-grid">
           <figure class="fig video-fig">
-            <video src="design/water-drop.mp4?v=202612082335" autoplay muted loop playsinline aria-label="Animation of a single water drop falling and rippling out"></video>
+            <video src="design/water-drop.mp4?v=202612091545" autoplay muted loop playsinline aria-label="Animation of a single water drop falling and rippling out"></video>
             <figcaption>The design goal: deliver each drop of water to the soil and keep it there, rather than losing it to evaporation or runoff.</figcaption>
           </figure>
           <div class="views">
@@ -113,7 +113,7 @@
         </div>
         <div class="design-grid">
           <figure class="fig">
-            <img src="design/prototype1-diagram.jpg?v=202612082335" alt="Diagram of the two test cups: Group B with 50 grams of control soil, and Group A with 50 grams of mycelium and mulch, both watered the same amount" loading="lazy">
+            <img src="design/prototype1-diagram.jpg?v=202612091545" alt="Diagram of the two test cups: Group B with 50 grams of control soil, and Group A with 50 grams of mycelium and mulch, both watered the same amount" loading="lazy">
             <figcaption>My low-fidelity sketch of the test: two identical cups containing 50 g of soil (control) and 50 g of mycelium, each given the same amount of water.</figcaption>
           </figure>
           <div class="views">
@@ -129,8 +129,8 @@
         </div>
 
         <div class="fig-row">
-          <figure class="fig"><img src="design/cups-setup.jpg?v=202612082335" alt="The two cups side by side: mycelium on the left and dark soil on the right" loading="lazy"><figcaption>Physical setup: the colonized mycelium kit (left) next to the control soil (right) in identical cups.</figcaption></figure>
-          <figure class="fig"><img src="design/cups-weighed.jpg?v=202612082335" alt="Each cup on a digital scale after watering" loading="lazy"><figcaption>Day 0: each cup weighed right after watering, with the cup's weight zeroed out, so both start at the same mass.</figcaption></figure>
+          <figure class="fig"><img src="design/cups-setup.jpg?v=202612091545" alt="The two cups side by side: mycelium on the left and dark soil on the right" loading="lazy"><figcaption>Physical setup: the colonized mycelium kit (left) next to the control soil (right) in identical cups.</figcaption></figure>
+          <figure class="fig"><img src="design/cups-weighed.jpg?v=202612091545" alt="Each cup on a digital scale after watering" loading="lazy"><figcaption>Day 0: each cup weighed right after watering, with the cup's weight zeroed out, so both start at the same mass.</figcaption></figure>
         </div>
 
         <!-- interactive chart built from our measured data -->
@@ -170,7 +170,7 @@
               </ul>
             </div>
           </div>
-          <figure class="fig"><img src="design/circuit.jpg?v=202612082335" alt="Simulated circuit with the Arduino Nano, relay, battery, pump and moisture sensor wired together" loading="lazy"><figcaption>Virtual prototype: the complete circuit was built in a simulator first. Since a single wiring error could damage the board, this allowed the physical build to proceed without component losses.</figcaption></figure>
+          <figure class="fig"><img src="design/circuit.jpg?v=202612091545" alt="Simulated circuit with the Arduino Nano, relay, battery, pump and moisture sensor wired together" loading="lazy"><figcaption>Virtual prototype: the complete circuit was built in a simulator first. Since a single wiring error could damage the board, this allowed the physical build to proceed without component losses.</figcaption></figure>
         </div>
 
         <!-- interactive sensor demo -->
@@ -197,8 +197,8 @@
         </div>
 
         <div class="fig-row">
-          <figure class="fig"><img src="design/sensor-readings.jpg?v=202612082335" alt="Two serial monitor windows: sensor value 0 when wet, and values around 500 to 600 when dry" loading="lazy"><figcaption>Test result: live sensor readings from the Arduino. Wet soil reads 0 (left); once removed from the soil, readings rise to approximately 500 to 620 (right) and the pump activates as designed.</figcaption></figure>
-          <figure class="fig"><img src="design/case-blueprint.jpg?v=202612082335" alt="Fusion 360 drawing of the protective case with top, side and section views" loading="lazy"><figcaption>Durability: Fusion 360 drawing of a sealed plastic enclosure that protects the electronics from water, dirt and animals. It is planned for 3D printing.</figcaption></figure>
+          <figure class="fig"><img src="design/sensor-readings.jpg?v=202612091545" alt="Two serial monitor windows: sensor value 0 when wet, and values around 500 to 600 when dry" loading="lazy"><figcaption>Test result: live sensor readings from the Arduino. Wet soil reads 0 (left); once removed from the soil, readings rise to approximately 500 to 620 (right) and the pump activates as designed.</figcaption></figure>
+          <figure class="fig"><img src="design/case-blueprint.jpg?v=202612091545" alt="Fusion 360 drawing of the protective case with top, side and section views" loading="lazy"><figcaption>Durability: Fusion 360 drawing of a sealed plastic enclosure that protects the electronics from water, dirt and animals. It is planned for 3D printing.</figcaption></figure>
         </div>
 
         <div class="callout">
@@ -214,7 +214,7 @@
           <p>Both prototypes combined into one system.</p>
         </div>
         <figure class="fig wide">
-          <img src="design/final-diagram.jpg?v=202612082335" alt="Diagram of the final system: a water reservoir and pump feed tubing with a drip nozzle over each of four mycelium-and-soil cups; each cup has a moisture sensor wired to an Arduino Nano, which controls the pump through a relay and reports to a laptop" loading="lazy">
+          <img src="design/final-diagram.jpg?v=202612091545" alt="Diagram of the final system: a water reservoir and pump feed tubing with a drip nozzle over each of four mycelium-and-soil cups; each cup has a moisture sensor wired to an Arduino Nano, which controls the pump through a relay and reports to a laptop" loading="lazy">
           <figcaption>My diagram of the final prototype. A single pump draws from a reservoir and feeds a drip nozzle above each pot. Each pot contains mycelium-treated soil and its own moisture sensor (colour-coded wires), all monitored by one Arduino that controls the pump through a relay.</figcaption>
         </figure>
 
