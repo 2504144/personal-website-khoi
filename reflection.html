@@ -38,20 +38,25 @@
 
     <section class="band tight">
       <div class="wrap">
-        <!-- REFLECTION VIDEO
-             Put your YouTube link in data-youtube below (unlisted is fine), for example:
-             data-youtube="https://youtu.be/AbCdEfGhIjK"
-             The page turns it into an embedded player by itself. -->
-        <figure class="fig video-embed" id="reflection-video" data-youtube="">
-          <div class="video-box">
-            <div class="video-wait">
-              <span class="step-no">▶</span>
-              <b>Reflection video</b>
-              <small>Video to be added</small>
-            </div>
+        <div class="video-layout">
+          <figure class="fig video-embed" id="reflection-video">
+            <video controls playsinline preload="metadata" poster="design/reflection-poster.jpg202612081940" aria-label="Khoi Tran reflection video">
+              <source src="design/reflection-video.mp4202612081940" type="video/mp4">
+              Your browser can't play this video. <a href="design/reflection-video.mp4">Download it instead.</a>
+            </video>
+            <figcaption>My video reflection on the APSC 169 design project (5 minutes).</figcaption>
+          </figure>
+          <div class="panel video-side">
+            <span class="tag-label">In this video</span>
+            <ol class="covers">
+              <li><b>What?</b> What I learned, what challenged my expectations, and what I learned about myself</li>
+              <li><b>So What?</b> Why this matters to me as a future engineer</li>
+              <li><b>Now What?</b> How I will apply it, and my next steps</li>
+              <li><b>Information Gap</b> The knowledge gap I found and how I addressed it</li>
+            </ol>
+            <p class="note">A written summary of each section is below.</p>
           </div>
-          <figcaption>Video reflection covering the four sections below: What? So What? Now What? and Information Gap.</figcaption>
-        </figure>
+        </div>
       </div>
     </section>
 
@@ -120,17 +125,5 @@
     <div class="wrap"><span>Made by <b>Khoi Tran</b> from Saskatoon</span><span>© 2026</span></div>
   </footer>
 
-  <script>
-  //turns a YouTube link into an embedded player
-  {
-    const fig = document.getElementById("reflection-video");
-    const link = fig.dataset.youtube.trim();
-    const id = (link.match(/(?:youtu\.be\/|v=|embed\/|shorts\/)([\w-]{11})/) || [])[1];
-    if (id) {
-      fig.querySelector(".video-box").innerHTML =
-        '<iframe src="https://www.youtube-nocookie.com/embed/' + id + '" title="Khoi Tran reflection video" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe>';
-    }
-  }
-  </script>
-</body>
+  </body>
 </html>
