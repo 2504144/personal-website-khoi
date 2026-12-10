@@ -636,3 +636,10 @@ input[type="range"] { accent-color: #39ff14; width: 100%; min-width: 140px; }
 /* small headshot in the contact box */
 .contact-head { display: flex; align-items: center; gap: 16px; }
 .contact-photo { width: 72px; height: 72px; flex: none; object-fit: cover; border: 2px solid #000; background: #fff; }
+
+/* round headshots */
+.headshot { border-radius: 50%; overflow: hidden; border: 3px solid var(--cyan); box-shadow: 0 0 24px rgba(57, 255, 20, .25); max-width: 280px; }
+.headshot img { aspect-ratio: 1 / 1; object-position: 50% 20%; border-radius: 50%; }
+.headshot::before, .headshot::after { display: none; }
+.contact-photo { border-radius: 50%; }
+@media (max-width: 760px) { .headshot { max-width: 180px; } }
